@@ -1,0 +1,27 @@
+{
+  "name": "defuddle",
+  "version": "1.0.0",
+  "description": "Extract main content from web pages as clean Markdown or HTML",
+  "author": "kepano (skill by OpenClaw)",
+  "license": "MIT",
+  "tags": ["web", "scraping", "markdown", "content-extraction", "readability"],
+  "tools": ["defuddle"],
+  "install": {
+    "command": "npm install -g defuddle",
+    "dependencies": ["nodejs", "npm"]
+  },
+  "examples": [
+    {
+      "description": "Extract article as markdown",
+      "command": "defuddle parse https://example.com/article --markdown"
+    },
+    {
+      "description": "Extract with full metadata",
+      "command": "defuddle parse https://example.com/article --json"
+    },
+    {
+      "description": "Get only the title",
+      "command": "defuddle parse https://example.com/article --property title"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "defuddle-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for defuddle content extraction",
+  "main": "defuddle-mcp.js",
+  "bin": {
+    "defuddle-mcp": "./defuddle-mcp.js"
+  },
+  "scripts": {
+    "start": "node defuddle-mcp.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": ["mcp", "defuddle", "web-scraping", "content-extraction"],
+  "license": "MIT"
+}

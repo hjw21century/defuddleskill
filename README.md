@@ -1,6 +1,6 @@
 # Defuddle Skill
 
-Extract main content from web pages as clean Markdown or HTML. Remove clutter like ads, sidebars, headers, footers, and get only the primary content.
+Extract main content from web pages as clean Markdown or HTML.
 
 ## Description
 
@@ -111,5 +111,10 @@ Defuddle vs Mozilla Readability:
 
 ## Links
 
-- GitHub: https://github.com/kepano/defuddle
+- Original: https://github.com/kepano/defuddle
 - Obsidian Web Clipper: https://github.com/obsidianmd/obsidian-clipper
+- This Skill: https://github.com/hjw21century/defuddleskill
+
+## License
+
+MIT
